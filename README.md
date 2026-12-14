@@ -1,4 +1,4 @@
-FinTrack is a personal finance application. Running the python file, a menu will be output in the terminal. The user can choose from 12 choices by entering the corresponding number:  
+FinTrack is a personal finance application. Running the python file, solution_final.py, a menu will be output in the terminal. The user can choose from 12 choices by entering the corresponding number:  
 1. Load transactions from file  
     -The user can input the name of a file (eg transactions.txt) containing transaction data. This is in the format MM/DD/YYYY,description,category,amount. Each line represents a different transaction. If there is already transaction data loaded, the user will be warned that that data will not be deleted (the data from the file will be added on top of it). It will prompt the user whether they want to continue, with Y meaning continue and N meaning don't.  
 2. View all transactions  
